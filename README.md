@@ -131,8 +131,8 @@ SmartTrack is an educational decision-support tool. Its recommendations are base
 
 ## 👩‍💻 Project Contributors
 
-SHROUK MEDHAT ELMAHALLAWY
-SAMAR HAMAM MOHAMED
+- **SHROUK MEDHAT ELMAHALLAWY**
+- **SAMAR HAMAM MOHAMED**
 ---
 
 **SmartTrack — Discover. Learn. Grow. 💜**

@@ -123,7 +123,7 @@ The application will open in your browser.
 
 Try SmartTrack here:
 
-**[Add your Streamlit application link here]**
+**[https://smarttrack-ml-project-rb6b3z2rh8fjun3hejp3in.streamlit.app/]**
 
 ## ⚠️ Important Note
 
